@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional portfolio of Nomitha Laxmi Ch, B.Tech CSE student seeking an internship.">
+  <title>Nomitha Laxmi Ch | Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" data-header>
+    <a class="brand" href="#home" aria-label="Nomitha Laxmi Ch home">
+      <span class="brand-mark">NL</span>
+      <span>Nomitha Laxmi Ch</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-button" type="button" data-theme-toggle aria-label="Toggle color theme" title="Toggle theme">
+        <span class="sun-icon" aria-hidden="true"></span>
+      </button>
+      <button class="menu-button" type="button" data-menu-toggle aria-label="Open menu" title="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-label="Portfolio introduction">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">B.Tech CSE student · Seeking internship</p>
+        <h1>Nomitha Laxmi Ch</h1>
+        <p class="hero-copy">
+          Computer Science undergraduate building practical full-stack applications,
+          IoT prototypes, and intelligent web experiences with clean, useful interfaces.
+        </p>
+        <div class="hero-actions" aria-label="Primary actions">
+          <a class="button primary" href="#projects">View Projects</a>
+          <a class="button secondary" href="assets/resume.jpeg" download>Download Resume</a>
+        </div>
+      </div>
+
+      <div class="quick-panel reveal" aria-label="Profile snapshot">
+        <div>
+          <strong>4</strong>
+          <span>Projects</span>
+        </div>
+        <div>
+          <strong>11+</strong>
+          <span>Skills</span>
+        </div>
+        <div>
+          <strong>955</strong>
+          <span>Inter Score</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section intro-section" aria-label="About Nomitha">
+      <div class="section-heading reveal">
+        <p class="eyebrow">About</p>
+        <h2>Focused on practical software, learning fast, and building with purpose.</h2>
+      </div>
+      <div class="about-grid">
+        <article class="about-copy reveal">
+          <p>
+            I am a B.Tech Computer Science and Engineering student at ICFAI University,
+            currently in my second year. My work spans full-stack web apps, database-backed
+            platforms, and an IoT smart dustbin prototype using sensors and embedded systems.
+          </p>
+          <p>
+            I enjoy machine learning, generative AI, cybersecurity, realtime solutions, and
+            web development. I am looking for an internship where I can contribute, learn from
+            engineers, and turn classroom fundamentals into reliable product work.
+          </p>
+        </article>
+        <button class="resume-preview reveal" type="button" data-resume-open aria-label="Open resume preview">
+          <img src="assets/resume.jpeg" alt="Resume preview for Nomitha Laxmi Ch">
+          <span>Open Resume</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-label="Projects">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Projects</p>
+        <h2>Selected work across web development and IoT.</h2>
+      </div>
+
+      <div class="filter-bar reveal" role="list" aria-label="Project filters">
+        <button class="filter active" type="button" data-filter="all">All</button>
+        <button class="filter" type="button" data-filter="full-stack">Full Stack</button>
+        <button class="filter" type="button" data-filter="iot">IoT</button>
+      </div>
+
+      <div class="project-grid" data-project-grid>
+        <article class="project-card reveal" data-category="full-stack">
+          <div class="card-top">
+            <h3>Blog Application</h3>
+            <span>Full Stack</span>
+          </div>
+          <p>A platform to create, edit, and manage blog posts with user authentication and comments.</p>
+          <div class="tags">
+            <span>Flask</span><span>SQL</span><span>HTML</span><span>Bootstrap</span>
+          </div>
+          <button class="text-button" type="button" data-project="blog">Explore</button>
+        </article>
+
+        <article class="project-card reveal" data-category="full-stack">
+          <div class="card-top">
+            <h3>Event Management Web Application</h3>
+            <span>Full Stack</span>
+          </div>
+          <p>Creates, schedules, and manages events with registrations, backend services, and an AI integration.</p>
+          <div class="tags">
+            <span>Python</span><span>JavaScript</span><span>SQLite3</span><span>HTML</span>
+          </div>
+          <button class="text-button" type="button" data-project="event">Explore</button>
+        </article>
+
+        <article class="project-card reveal" data-category="full-stack">
+          <div class="card-top">
+            <h3>E-Commerce Web Application</h3>
+            <span>Full Stack</span>
+          </div>
+          <p>Supports product browsing, cart management, and secure checkout with a Flask and SQL backend.</p>
+          <div class="tags">
+            <span>Flask</span><span>SQL</span><span>CSS</span><span>Bootstrap</span>
+          </div>
+          <button class="text-button" type="button" data-project="commerce">Explore</button>
+        </article>
+
+        <article class="project-card reveal" data-category="iot">
+          <div class="card-top">
+            <h3>Automatic Smart Dustbin</h3>
+            <span>IoT</span>
+          </div>
+          <p>Touch-free waste disposal prototype using ultrasonic detection, servo control, and embedded hardware.</p>
+          <div class="tags">
+            <span>Arduino</span><span>ESP32</span><span>HC-SR04</span><span>Servo</span>
+          </div>
+          <button class="text-button" type="button" data-project="dustbin">Explore</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills" aria-label="Skills and interests">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Skills</p>
+        <h2>Tools and foundations I use to build.</h2>
+      </div>
+
+      <div class="skills-layout">
+        <div class="skill-group reveal">
+          <h3>Languages</h3>
+          <div class="skill-meter"><span>Python</span><i style="--level: 82%"></i></div>
+          <div class="skill-meter"><span>Java</span><i style="--level: 70%"></i></div>
+          <div class="skill-meter"><span>C</span><i style="--level: 66%"></i></div>
+          <div class="skill-meter"><span>SQL</span><i style="--level: 76%"></i></div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3>Web & Platforms</h3>
+          <div class="chip-cloud">
+            <span>HTML</span><span>CSS</span><span>Flask</span><span>Bootstrap</span>
+            <span>Git</span><span>Linux</span><span>VS Code</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3>Core Domains</h3>
+          <div class="chip-cloud accent">
+            <span>DAA</span><span>AI</span><span>IoT</span><span>OS</span><span>DBMS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section education-section" id="education" aria-label="Education">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Education</p>
+        <h2>Academic timeline.</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <span class="timeline-dot"></span>
+          <time>2024 - 2028</time>
+          <h3>ICFAI University</h3>
+          <p>B.Tech, Computer Science & Engineering · 2nd Year</p>
+        </article>
+        <article class="timeline-item reveal">
+          <span class="timeline-dot"></span>
+          <time>March 2024</time>
+          <h3>Telangana Board of Intermediate Education</h3>
+          <p>Intermediate, MPC · English Medium · A Grade · 955 / 1000</p>
+        </article>
+        <article class="timeline-item reveal">
+          <span class="timeline-dot"></span>
+          <time>July 2022</time>
+          <h3>CBSE - Central Board of Secondary Education</h3>
+          <p>Class X, Time School, Kandalakoya, R.R. Dist · 472 / 500</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact" aria-label="Contact">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Open to internship opportunities and collaborative projects.</h2>
+      </div>
+
+      <div class="contact-grid">
+        <a class="contact-link reveal" href="mailto:nomithalaxmi@gmail.com">
+          <span>Email</span>
+          <strong>nomithalaxmi@gmail.com</strong>
+        </a>
+        <a class="contact-link reveal" href="tel:+917011889455">
+          <span>Phone</span>
+          <strong>+91 7011889455</strong>
+        </a>
+        <a class="contact-link reveal" href="https://github.com/nomithalaxmi" target="_blank" rel="noreferrer">
+          <span>GitHub</span>
+          <strong>github.com/nomithalaxmi</strong>
+        </a>
+        <a class="contact-link reveal" href="https://linkedin.com/in/nomitha-laxmi-25a264321" target="_blank" rel="noreferrer">
+          <span>LinkedIn</span>
+          <strong>nomitha-laxmi-25a264321</strong>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="modal" data-project-modal aria-labelledby="modal-title">
+    <button class="icon-button close-modal" type="button" data-close-modal aria-label="Close project details" title="Close">
+      <span aria-hidden="true">x</span>
+    </button>
+    <p class="eyebrow" data-modal-type>Project</p>
+    <h2 id="modal-title" data-modal-title></h2>
+    <p data-modal-body></p>
+    <div class="tags" data-modal-tags></div>
+  </dialog>
+
+  <dialog class="modal resume-modal" data-resume-modal aria-label="Resume preview">
+    <button class="icon-button close-modal" type="button" data-resume-close aria-label="Close resume preview" title="Close">
+      <span aria-hidden="true">x</span>
+    </button>
+    <img src="assets/resume.jpeg" alt="Full resume preview for Nomitha Laxmi Ch">
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
